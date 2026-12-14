@@ -6,6 +6,8 @@ All notable changes to weirdnet-device-link are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-14
+
 ### Changed
 
 - Moves to weirdnet-net 0.9 (from 0.8). The weirdnet-net types in this crate's API are the 0.9 ones, so code that also depends on weirdnet-net needs 0.9 as well.
@@ -72,7 +74,8 @@ Releases as 0.3.0 (breaking: codes change).
 - Device linking over a QR offer or invite, a 6-digit code check and a sealed identity transfer, moved from Morph.
 - Builds on weirdnet-net 0.4.0.
 
-[Unreleased]: https://github.com/WeirdBrains/weirdnet-device-link/compare/v0.4.2...HEAD
+[Unreleased]: https://github.com/WeirdBrains/weirdnet-device-link/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/WeirdBrains/weirdnet-device-link/compare/v0.4.2...v0.5.0
 [0.4.2]: https://github.com/WeirdBrains/weirdnet-device-link/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/WeirdBrains/weirdnet-device-link/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/WeirdBrains/weirdnet-device-link/compare/v0.3.1...v0.4.0
