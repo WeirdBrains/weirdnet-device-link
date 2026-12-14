@@ -2,6 +2,13 @@
 
 Running notes for [weirdnet-device-link](https://github.com/WeirdBrains/weirdnet-device-link), newest first.
 
+## 2026-12-14: v0.5.0 released
+
+- What changed: released v0.5.0 with the release tool from [88de262](https://github.com/WeirdBrains/weirdnet-device-link/commit/88de262fcf3216af7b58077016041daa403e0bbc): release commit [7c1aad3](https://github.com/WeirdBrains/weirdnet-device-link/commit/7c1aad3a1b6aaefef973d2a3a54e854c56f669fa), tag [v0.5.0](https://github.com/WeirdBrains/weirdnet-device-link/releases/tag/v0.5.0), on [crates.io](https://crates.io/crates/weirdnet-device-link/0.5.0) and [docs.rs](https://docs.rs/weirdnet-device-link/0.5.0).
+- Checks run: the release tool checks before the commit; CI on the release commit passed (CI run 49356355593, CI run 49356353613).
+- Not tested: live networks and devices.
+- What's left and next: nothing for this release; the Weirdnet site lists v0.5.0.
+
 ## 2026-12-14: weirdnet-net 0.9 (release 0.5.0)
 
 - What changed: weirdnet-net requirement 0.8 → 0.9.0; no code changes were needed. Commit: the one that adds this entry.
