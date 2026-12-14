@@ -2,6 +2,13 @@
 
 Running notes for [weirdnet-device-link](https://github.com/WeirdBrains/weirdnet-device-link), newest first.
 
+## 2026-12-14: weirdnet-net 0.9 (release 0.5.0)
+
+- What changed: weirdnet-net requirement 0.8 → 0.9.0; no code changes were needed. Commit: the one that adds this entry.
+- Checks run: `cargo fmt --check`, `cargo clippy --locked --all-targets --all-features -- -D warnings`, `cargo test --locked --all-features` and `cargo test --locked`, against the published weirdnet-net 0.9.0.
+- Not tested: live networks and devices.
+- What's left and next: release v0.5.0 with the release tool from this commit once CI is green, then update the version on the Weirdnet site.
+
 ## 2026-11-22: v0.4.2
 
 - What changed: released the Morph additions that were on main (`offer_scheme`, `is_offer`, `known_relays`, `parse_relays`, `relays_from_env` and `link_node_config`) as [v0.4.2](https://github.com/WeirdBrains/weirdnet-device-link/releases/tag/v0.4.2), published at [crates.io/crates/weirdnet-device-link/0.4.2](https://crates.io/crates/weirdnet-device-link/0.4.2). Michael approved this release.
